@@ -1,0 +1,90 @@
+    1  ls -a
+    2  vim .bashrc
+    3  cat .bashrc
+    4  source .bashrc
+    5  cat .bashrc
+    6  source .bashrc
+    7  vim .bashrc
+    8  source .bashrc
+    9  ls -a
+   10  ls
+   11  cd phys1655
+   12  ls -a
+   13  cd hw
+   14  git clone git@github.com:KIERA0322/HW01.git
+   15  ls -a
+   16  rm HW01
+   17  rm -rf HW01
+   18  ls 
+   19  git clone git@github.com:KIERA0322/HW01.git
+   20  ls -a
+   21  cd HW01
+   22  ls
+   23  cat README.md
+   24  mkdir testdir
+   25  ls -a
+   26  cd testdir
+   27  man ls
+   28  man cd
+   29  cd ..
+   30  ls -a
+   31  cp README.md ~/testdir/READMEINTESTDIR.md
+   32  cp README.md ./testdir/READMEINTESTDIR.md
+   33  ls -a
+   34  cd testdir
+   35  ls -a
+   36  tail READMEINTESTDIR.md
+   37  . lmao
+   38  cat
+   39  cat > list1
+   40  ls -a
+   41  cat list1
+   42  cat >> list1
+   43  cat list1
+   44  cat list1 | grep A
+   45  who
+   46  who?
+   47  cat lol
+   48  cat list1 grep A*
+   49  cat list1  grep A*
+   50  cat list1 | grep A*
+   51  cd ..
+   52  touch mailbox1.txt
+   53  chmod o-wx mailbox1.txt
+   54  ls -l
+   55  ls -lag
+   56  sleep 5
+   57  sleep 100
+   58  bg
+   59  kill %1
+   60  ps
+   61  which ls
+   62  ls -a
+   63  cd ..
+   64  ls -a
+   65  cd ..
+   66  ls -a
+   67  cd hw
+   68  ls -a
+   69  ?????????????
+   70  Ohhhh I killed my git :(
+   71  git clone git@github.com:KIERA0322/HW01.git
+   72  ls -a
+   73  cd HW01
+   74  ls -a
+   75  aww man
+   76  ls -a README.md
+   77  ls -a
+   78  ls -l
+   79  gzip README.md
+   80  ls 
+   81  ls -l
+   82  gunzip README.md.gz
+   83  ls
+   84  echo $SHELL
+   85  echo $PATH
+   86  export VAR = "Test"
+   87  export VAR =test
+   88  export VAR=test
+   89   echo $VAR
+   90  history 100 > history.txt
